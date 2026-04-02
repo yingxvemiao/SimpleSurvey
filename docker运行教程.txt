@@ -1,0 +1,8 @@
+D:\SimpleSurvey 打开一个终端，执行：
+$env:HTTP_PROXY="http://127.0.0.1:7890"
+$env:HTTPS_PROXY="http://127.0.0.1:7890"
+$env:NO_PROXY="localhost,127.0.0.1,::1"
+docker compose up --build
+D:\SimpleSurvey\frontend再开一个新终端，执行：
+npm.cmd run dev
+打开网页：http://localhost:3000
